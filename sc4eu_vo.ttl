@@ -1,0 +1,857 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dcterms: <http://purl.org/dc/terms/#>.
+@prefix ex: <https://example.com/ns#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+<https://example.com#e3247433-b0b9-48e5-9f10-0003c8ef1cc7> rdf:type rdfs:Resource;
+    dcterms:identifier "e3247433-b0b9-48e5-9f10-0003c8ef1cc7";
+    rdfs:label "Past Demand";
+    dcterms:description "Past demand is the historical record of quantities of a product or service that customers requested or purchased over prior time periods, used as the basis for forecasting and planning";
+    ex:status "accept";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-28T07:13:06.539Z"^^xsd:dateTime.
+<https://example.com#ac8ec0bb-4558-4b19-81b0-c848f4a048fb> rdf:type rdfs:Resource;
+    dcterms:identifier "ac8ec0bb-4558-4b19-81b0-c848f4a048fb";
+    rdfs:label "True Demand";
+    dcterms:description "True demand refers to the actual end market need for a product. True demand is independent of any distortions caused by safety stocks, ordering behavior, or supply constraints traversing the supply chain. In constrained situations, customer orders are not a good indicator of true demand. Instead, demand visibility efforts aim to reconstruct or approximate true demand to support better planning and long-term capacity decisions.";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-06-11T08:48:00.720Z"^^xsd:dateTime.
+<https://example.com#f47de173-cd8e-48c7-8d39-906648d3aef2> rdf:type rdfs:Resource;
+    dcterms:identifier "f47de173-cd8e-48c7-8d39-906648d3aef2";
+    rdfs:label "Desired Inventory Coverage ";
+    skos:altLabel "Desired Inventory Reach";
+    dcterms:description "Target Inventory Coverage, considered the optimal level for running a business. It is measured in ‘Weeks of inventory’. ";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:51:27.425Z"^^xsd:dateTime.
+<https://example.com#5b71df05-24da-4be4-bc67-ddc5bfdc8d0a> rdf:type rdfs:Resource;
+    dcterms:identifier "5b71df05-24da-4be4-bc67-ddc5bfdc8d0a";
+    rdfs:label "Pork Cycle";
+    dcterms:description "The Pork Cycle is a metaphor for boom-and-bust investment patterns caused by delayed supply responses to demand conditions. It illustrates how shortages can trigger overinvestment, which later results in overcapacity, price declines, and underinvestment, perpetuating the cycle. This phenomenon typically occurs in industries where capacity has a limited lifetime (e.g., agriculture) or where growth and uncertainty make forecasts difficult (e.g., semiconductors)";
+    ex:status "accept";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-12T13:06:39.746Z"^^xsd:dateTime.
+<https://example.com#c557f155-90db-4dc2-9ba1-f5020625cbba> rdf:type rdfs:Resource;
+    dcterms:identifier "c557f155-90db-4dc2-9ba1-f5020625cbba";
+    rdfs:label "Underutilization ";
+    skos:altLabel "Desired Utilization Rate (DUR)";
+    dcterms:description "Use of capacity at a level that is lower than desired. ";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-09-06T05:27:36.181Z"^^xsd:dateTime.
+<https://example.com#96e3059c-540c-4b03-b13c-71573c598596> rdf:type rdfs:Resource;
+    dcterms:identifier "96e3059c-540c-4b03-b13c-71573c598596";
+    rdfs:label "Bullwhip Effect";
+    dcterms:description "The bullwhip effect refers to demand distortions that amplify as information moves upstream in the supply chain, often due to forecast updates, order batching, and demand signal processing.";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-11-25T07:34:51.308Z"^^xsd:dateTime.
+<https://example.com#2af7f230-5f50-4c49-810c-b3f99d447455> rdf:type rdfs:Resource;
+    dcterms:identifier "2af7f230-5f50-4c49-810c-b3f99d447455";
+    rdfs:label "Demand Short-Term ";
+    dcterms:description "Short-term demand refers to forecasted or actual demand over a short planning horizon—typically days or weeks. It is used for near-term scheduling and order fulfilment decisions.";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-11-25T11:57:12.320Z"^^xsd:dateTime.
+<https://example.com#45614f02-6c70-4fcf-811d-1fee1713658b> rdf:type rdfs:Resource;
+    dcterms:identifier "45614f02-6c70-4fcf-811d-1fee1713658b";
+    rdfs:label "Semantic Technology";
+    dcterms:description "@Proposal: A technology that is somehow based on one or many Semantic Web specifications ";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:06:39.487Z"^^xsd:dateTime.
+<https://example.com#45b1a74f-a7f1-42e4-9f4f-fc1cb90df1ba> rdf:type rdfs:Resource;
+    dcterms:identifier "45b1a74f-a7f1-42e4-9f4f-fc1cb90df1ba";
+    rdfs:label "curation";
+    dcterms:description "A planned process in which existing data is collected, organized, and improved in preparation for subsequent use.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/sepio/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FSEPIO_0000131";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:40:52.508Z"^^xsd:dateTime.
+<https://example.com#45bc671c-15a1-4ee0-931e-af2f6dd3f08f> rdf:type rdfs:Resource;
+    dcterms:identifier "45bc671c-15a1-4ee0-931e-af2f6dd3f08f";
+    rdfs:label "Semantic Web Standards";
+    dcterms:description "The development of services is simplified if different data providers use common representations for their data. We therefore need a way for data providers to describe their datasets and a means to reference definitions shared with other data providers. These descriptions may include constraints that can be used to validate the data as a basis for checking for internal consistency. Communities of data providers and consumers have a common interest in defining and using such standards. The kinds of standards will vary considerably. Some are community based, whilst others require international agreements involving a more formal approach for how they are developed and maintained.  W3C aims to support lightweight community based standards that can be incubated within W3C Community Groups, and if appropriate, transferred to Working Groups where a formal standards track process is desired, e.g. for core standards where a greater level of scrutiny is needed.";
+    rdfs:seeAlso "https://www.w3.org/2017/12/odi-study/";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:08:25.120Z"^^xsd:dateTime.
+<https://example.com#c7f3da60-5199-4465-8e31-277b45784236> rdf:type rdfs:Resource;
+    dcterms:identifier "c7f3da60-5199-4465-8e31-277b45784236";
+    rdfs:label "Semantic Web";
+    dcterms:description "The Semantic Web is an extension of the current web that enables data to be shared and reused across applications, enterprises, and communities by attaching meaning (semantics) to the data. It plays a role in the digital reference ontology mentioned in the documents, supporting intelligent data access and reasoning in distributed systems.";
+    rdfs:seeAlso "https://www.w3.org/2001/sw/wiki/Main_Page";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-09-09T12:47:32.333Z"^^xsd:dateTime.
+<https://example.com#29a4abf9-d093-4598-af4e-93e26d364af5> rdf:type rdfs:Resource;
+    dcterms:identifier "29a4abf9-d093-4598-af4e-93e26d364af5";
+    rdfs:label "Inventory Coverage";
+    skos:altLabel "Inventory Reach", "Days of Inventory";
+    dcterms:description "Inventory Coverage is a measure of how long a company‘s current inventory will last under normal sales conditions. It is measured in time (e.g. weeks).";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-09-06T05:29:21.158Z"^^xsd:dateTime.
+<https://example.com#e73367f5-3971-4e94-8f95-6ce4aff94578> rdf:type rdfs:Resource;
+    dcterms:identifier "e73367f5-3971-4e94-8f95-6ce4aff94578";
+    rdfs:label "Fab";
+    skos:altLabel "Fabrication plant; Frontend";
+    dcterms:description "A fab (short for fabrication plant) is a manufacturing facility where semiconductor wafers (discs containing integrated circuits) are produced.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Fab";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-12T12:39:14.585Z"^^xsd:dateTime.
+<https://example.com#0c8d7d97-2f0c-489e-9820-ee8647850254> rdf:type rdfs:Resource;
+    dcterms:identifier "0c8d7d97-2f0c-489e-9820-ee8647850254";
+    rdfs:label "Front End";
+    skos:altLabel "Front End fabrication factory", "wafer fab";
+    dcterms:description "In semiconductor manufacturing, the fabrication process in which the integrated circuit is formed in and on the wafer. Compare back end.";
+    rdfs:seeAlso "https://secure.thresholdsystems.com/KnowledgeCenter/Glossary.aspx";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:55:57.619Z"^^xsd:dateTime.
+<https://example.com#86a9c39e-c3c0-40db-a9c6-e1b2cdb07a82> rdf:type rdfs:Resource;
+    dcterms:identifier "86a9c39e-c3c0-40db-a9c6-e1b2cdb07a82";
+    rdfs:label "Back End";
+    skos:altLabel "Back End Factory", "Back End Fab";
+    dcterms:description "In semiconductor manufacturing, it contains the last stages of production with the package, assembly and test stages. Includes burn-in and environmental test functions. Back End stages implement the production from Front End stages.  Back End and Front End are generally performed in two distinct factories (fab).";
+    rdfs:seeAlso "https://secure.thresholdsystems.com/KnowledgeCenter/Glossary.aspx";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:32:18.664Z"^^xsd:dateTime.
+<https://example.com#dd1eb576-d83b-4d0d-ac05-d8d09d0e1264> rdf:type rdfs:Resource;
+    dcterms:identifier "dd1eb576-d83b-4d0d-ac05-d8d09d0e1264";
+    rdfs:label "Bill Of Material";
+    skos:altLabel "BOM";
+    dcterms:description "A BILL OF MATERIALS (BOM) describes the component products used to make another product. Substitution, often associated with binning, is based on the possibility that alternative items might be used to finish a process step.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Bill_Of_Material";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-07-04T08:33:09.428Z"^^xsd:dateTime.
+<https://example.com#d0600216-6f78-4976-a660-a3066baae7da> rdf:type rdfs:Resource;
+    dcterms:identifier "d0600216-6f78-4976-a660-a3066baae7da";
+    rdfs:label "Borderless Fab Setting";
+    dcterms:description "A strategy in which semiconductor companies use a globally distributed network of fabs and subcontractors without geographical constraints to increase flexibility and resiliency.";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-09-02T12:50:55.790Z"^^xsd:dateTime.
+<https://example.com#abeb6a5c-cc98-4921-a42e-f90b6d6f9533> rdf:type rdfs:Resource;
+    dcterms:identifier "abeb6a5c-cc98-4921-a42e-f90b6d6f9533";
+    rdfs:label "Chip";
+    skos:altLabel "Die";
+    dcterms:description "A chip is a small piece of semiconducting material on which an integrated circuit is embedded. Also known as a die";
+    rdfs:seeAlso "https://secure.thresholdsystems.com/KnowledgeCenter/Glossary.aspx";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-12T12:35:13.741Z"^^xsd:dateTime.
+<https://example.com#e655023c-d74f-410a-92f8-8d600cd72d96> rdf:type rdfs:Resource;
+    dcterms:identifier "e655023c-d74f-410a-92f8-8d600cd72d96";
+    rdfs:label "Die Bank";
+    dcterms:description "A die bank is an area in production where (usually) tested wafers are stored waiting for disposition and further production.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Die_Bank";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:53:17.635Z"^^xsd:dateTime.
+<https://example.com#68392d7e-0253-4edc-96ef-d6f9c8306649> rdf:type rdfs:Resource;
+    dcterms:identifier "68392d7e-0253-4edc-96ef-d6f9c8306649";
+    rdfs:label "Capacity Bottleneck";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Capacity_Bottleneck";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-04-23T09:36:18.089Z"^^xsd:dateTime.
+<https://example.com#5990ff8a-be1c-4485-a18d-1eb64db342e3> rdf:type rdfs:Resource;
+    dcterms:identifier "5990ff8a-be1c-4485-a18d-1eb64db342e3";
+    rdfs:label "Business Cycle";
+    dcterms:description "Periods of prosperity generally followed by periods of depression make up what is called the business cycle. Such cycles tend to vary in length and magnitude and are often dealt with as a separate subcomponent of the basic pattern contained in a time series.";
+    rdfs:seeAlso "https://robjhyndman.com/mwh3/FG4.pdf";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:35:32.725Z"^^xsd:dateTime.
+<https://example.com#f452a6e2-b533-4a5a-8b36-60d2115d63e3> rdf:type rdfs:Resource;
+    dcterms:identifier "f452a6e2-b533-4a5a-8b36-60d2115d63e3";
+    rdfs:label "Aggregated Capacity";
+    skos:altLabel "_DR pl";
+    dcterms:description "(restricted) The Aggregated Capacity Group combines products that are interchangeable in production resources (e.g. can be produced on the same equipment) and having the same capacity consumption. Using an ACG provides flexibility in a way of switching demands of this products within this ACG.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Aggregated_Capacity";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#c66b03e7-249c-4bf8-962d-8a37200f2ae3> rdf:type rdfs:Resource;
+    dcterms:identifier "c66b03e7-249c-4bf8-962d-8a37200f2ae3";
+    rdfs:label "Confirmation";
+    skos:altLabel "_DR pl";
+    dcterms:description "Order acknowledgement";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Confirmation";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#73d4e9a6-26b1-46be-ba9d-76886361c851> rdf:type rdfs:Resource;
+    dcterms:identifier "73d4e9a6-26b1-46be-ba9d-76886361c851";
+    rdfs:label "Customer Logistics Management Representative";
+    skos:altLabel "_DR pl";
+    dcterms:description "Being the main interface between Customer, Sales and the Supply Chain Planner he is responsible for the demand fulfilment process. It is his task to ensure in-time delivery to customers based on orders and forecasts and to achieve high customer satisfaction.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Customer_Logistics_Management_Representative";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:43:02.604Z"^^xsd:dateTime.
+<https://example.com#71fabe0a-bb3f-4e93-83df-daa77c1eb6be> rdf:type rdfs:Resource;
+    dcterms:identifier "71fabe0a-bb3f-4e93-83df-daa77c1eb6be";
+    rdfs:label "Edge";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Edge";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#517f5c4a-195e-4d71-9748-b81848e9a445> rdf:type rdfs:Resource;
+    dcterms:identifier "517f5c4a-195e-4d71-9748-b81848e9a445";
+    rdfs:label "Marketing Demand";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Marketing_Demand";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#c44016c0-d377-4a93-9f22-57bbda510700> rdf:type rdfs:Resource;
+    dcterms:identifier "c44016c0-d377-4a93-9f22-57bbda510700";
+    rdfs:label "nEWs";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23NEWs";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:03:25.599Z"^^xsd:dateTime.
+<https://example.com#9990fa2f-c4c8-45e4-9201-26ee4ccc90e6> rdf:type rdfs:Resource;
+    dcterms:identifier "9990fa2f-c4c8-45e4-9201-26ee4ccc90e6";
+    rdfs:label "Operational Demand";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Operational_Demand";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#273e9482-c646-4a28-a0a0-8bbdffb94951> rdf:type rdfs:Resource;
+    dcterms:identifier "273e9482-c646-4a28-a0a0-8bbdffb94951";
+    rdfs:label "Order Reschedule";
+    skos:altLabel "_DR pl";
+    dcterms:description "Any change in the requested order delivery date in an order line is referred to as an order rescheduling.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Order_Reschedule";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#059720b0-2438-47d0-a07d-14350ba1580c> rdf:type rdfs:Resource;
+    dcterms:identifier "059720b0-2438-47d0-a07d-14350ba1580c";
+    rdfs:label "Planning";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Planning";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T12:38:15.247Z"^^xsd:dateTime.
+<https://example.com#5964a671-3e1f-4718-9a7f-17c01614d745> rdf:type rdfs:Resource;
+    dcterms:identifier "5964a671-3e1f-4718-9a7f-17c01614d745";
+    rdfs:label "Planning Constraint";
+    skos:altLabel "_DR pl";
+    dcterms:description "A PLANNING CONSTRAINT restricts the action space. This space is formed by alternative actions that are a result of the planning decisions (Schneeweis 2003). In the planning domain, PLANNING CONSTRAINTS, often the capacity offered by resources, limit the quantities that are assigned to the PLANNING OBJECTS or impact the temporal properties of PLANNING OBJECTS.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Planning_Constraint";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#33a63ab3-941d-4406-ae50-61b19ed8d6c5> rdf:type rdfs:Resource;
+    dcterms:identifier "33a63ab3-941d-4406-ae50-61b19ed8d6c5";
+    rdfs:label "Planning Decision";
+    skos:altLabel "_DR pl";
+    dcterms:description "Decisions determined by a Decision Making Unit";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Planning_Decision";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#e5affe98-acd0-4072-b8ca-6585615fa17e> rdf:type rdfs:Resource;
+    dcterms:identifier "e5affe98-acd0-4072-b8ca-6585615fa17e";
+    rdfs:label "Hierarchical Situation";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Hierarchical_Situation";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#982a684c-ce5d-428a-ac96-abc0cbdacabf> rdf:type rdfs:Resource;
+    dcterms:identifier "982a684c-ce5d-428a-ac96-abc0cbdacabf";
+    rdfs:label "Frozen Fence";
+    skos:altLabel "_DR pl";
+    dcterms:description "FROZEN FENCE is used to set a frozen interval  in which decision making is not allowed to change the previously determined values.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Frozen_Fence";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#b833fb54-a3dd-4843-8deb-541138ef5eec> rdf:type rdfs:Resource;
+    dcterms:identifier "b833fb54-a3dd-4843-8deb-541138ef5eec";
+    rdfs:label "Process";
+    skos:altLabel "_DR pl";
+    dcterms:description "A collection of subprocesses that meet a specific business objective. E.g. Perform Sourcing or Purchase Materials and Services";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-PMV%23Process";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#8445acc4-4300-4c9b-a9af-20994259b18f> rdf:type rdfs:Resource;
+    dcterms:identifier "8445acc4-4300-4c9b-a9af-20994259b18f";
+    rdfs:label "Promise";
+    skos:altLabel "_DR pl";
+    dcterms:description "Is the uncommitted portion of supply by the master production schedule and material plan";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Promise";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-09-18T14:16:45.304Z"^^xsd:dateTime.
+<https://example.com#1ccbb124-456d-4c64-9d8e-748d7f2ee139> rdf:type rdfs:Resource;
+    dcterms:identifier "1ccbb124-456d-4c64-9d8e-748d7f2ee139";
+    rdfs:label "Replanning Degree";
+    skos:altLabel "_DR pl";
+    dcterms:description "The degree distinguishes replanning from scratch and repair of existing plans (Vieria et al. 2003).";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Replanning_Degree";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#5e8e7a2c-5de6-4a74-a250-cc7195bbbe50> rdf:type rdfs:Resource;
+    dcterms:identifier "5e8e7a2c-5de6-4a74-a250-cc7195bbbe50";
+    rdfs:label "Sales Demand";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Sales_Demand";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:04:23.449Z"^^xsd:dateTime.
+<https://example.com#b7277f2f-cef0-4188-81b8-be78f4869e56> rdf:type rdfs:Resource;
+    dcterms:identifier "b7277f2f-cef0-4188-81b8-be78f4869e56";
+    rdfs:label "Supply Demand Match";
+    skos:altLabel "_DR pl";
+    dcterms:description "Supply and demand match when sufficient materials exist to cover material demand while taking available capacity into account.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Supply_Demand_Match";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:01:08.338Z"^^xsd:dateTime.
+<https://example.com#20aa6325-719a-4666-81f6-6d055ee97527> rdf:type rdfs:Resource;
+    dcterms:identifier "20aa6325-719a-4666-81f6-6d055ee97527";
+    rdfs:label "Supply Picture";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Supply_Picture";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#aa266f71-b4da-4673-8fa6-117fb0aa52f7> rdf:type rdfs:Resource;
+    dcterms:identifier "aa266f71-b4da-4673-8fa6-117fb0aa52f7";
+    rdfs:label "Target";
+    skos:altLabel "_DR pl";
+    dcterms:description "Targets are prescribed values for the different performance measures.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Target";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:01:36.189Z"^^xsd:dateTime.
+<https://example.com#214144da-cbaa-4950-ac65-70c46ded293f> rdf:type rdfs:Resource;
+    dcterms:identifier "214144da-cbaa-4950-ac65-70c46ded293f";
+    rdfs:label "Vertex";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Vertex";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:05:04.910Z"^^xsd:dateTime.
+<https://example.com#f7637daf-b71b-4ced-8b54-888c21a4ed22> rdf:type rdfs:Resource;
+    dcterms:identifier "f7637daf-b71b-4ced-8b54-888c21a4ed22";
+    rdfs:label "Technology Node Group";
+    skos:altLabel "Node; Technology Node";
+    dcterms:description "In the context of semiconductors, a technology or process node refers to the manufacturing technology used to fabricate integrated circuits (ICs), typically expressed in nanometers (nm). It historically indicated the minimum feature size (such as the gate length of a transistor) that could be reliably produced on a chip. However, in modern semiconductor manufacturing, the term has become more of a marketing label than a precise physical measurement. Today, process node names (e.g., 5 nm, 3 nm) represent a generation of technology rather than an exact dimension. They often imply improvements in: transistor density (more transistors per unit area), performance (higher speed, lower power consumption), power efficiency (better energy per operation).";
+    rdfs:seeAlso "Node; Fab: Lithography";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-09-17T12:22:33.934Z"^^xsd:dateTime.
+<https://example.com#5ec8e410-2180-4a1a-87c2-30e68a684555> rdf:type rdfs:Resource;
+    dcterms:identifier "5ec8e410-2180-4a1a-87c2-30e68a684555";
+    rdfs:label "Capacity Utilization";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/scor/terms?iri=http%3A%2F%2Fpurl.org%2Feis%2Fvocab%2Fscor%23hasMetricAM_9";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-04-23T09:37:26.512Z"^^xsd:dateTime.
+<https://example.com#763f9faa-f1e1-4265-ae07-b65eafc9b570> rdf:type rdfs:Resource;
+    dcterms:identifier "763f9faa-f1e1-4265-ae07-b65eafc9b570";
+    rdfs:label "inventory target";
+    dcterms:description "Target inventory is the planned level of stock a company aims to maintain in order to balance service level objectives with cost considerations. This target guides replenishment decisions, such as order timing and order quantities. This can be measured in units, in money or in coverage of days of sales.\"";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-01-28T14:34:28.420Z"^^xsd:dateTime.
+<https://example.com#8a73b95b-2800-45b6-a7df-94d888fa3e02> rdf:type rdfs:Resource;
+    dcterms:identifier "8a73b95b-2800-45b6-a7df-94d888fa3e02";
+    rdfs:label "Billing";
+    skos:altLabel "Invoicing", "Sending an invoice";
+    dcterms:description "The process of requesting payment of a debt for goods or services. ";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/ncit/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C88189";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-11-26T10:31:39.932Z"^^xsd:dateTime.
+<https://example.com#a3a6033c-6eb2-459d-b60d-7898b1fde5d6> rdf:type rdfs:Resource;
+    dcterms:identifier "a3a6033c-6eb2-459d-b60d-7898b1fde5d6";
+    rdfs:label "Granularity";
+    dcterms:description "A data unit, as part of the whole collection of data, that has a high level of detail in distinct parts.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/ncit/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C142567";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-09-18T14:05:58.638Z"^^xsd:dateTime.
+<https://example.com#1ccc7b36-6107-4ec4-8b83-4d9965ad12ab> rdf:type rdfs:Resource;
+    dcterms:identifier "1ccc7b36-6107-4ec4-8b83-4d9965ad12ab";
+    rdfs:label "Transparency Graph";
+    skos:altLabel "Transition Table";
+    dcterms:description "graph that can translate market segment information to technology nodes";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:08:24.551Z"^^xsd:dateTime.
+<https://example.com#d72bc058-65ba-4312-a78e-ca69a3dce947> rdf:type rdfs:Resource;
+    dcterms:identifier "d72bc058-65ba-4312-a78e-ca69a3dce947";
+    rdfs:label "Analog Integrated Circuit";
+    dcterms:description " type of semiconductor device that processes continuous signals to perform functions such as amplification, filtering, and modulation";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:31:55.937Z"^^xsd:dateTime.
+<https://example.com#7f3329e8-301e-43f1-b5ba-43c4aee22ddd> rdf:type rdfs:Resource;
+    dcterms:identifier "7f3329e8-301e-43f1-b5ba-43c4aee22ddd";
+    rdfs:label "Allocation";
+    dcterms:description "Allocation refers to the process of assigning available supply to customer orders, especially when demand exceeds supply. It is often governed by predefined rules or priorities to manage shortages effectively.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Allocation";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-29T06:39:34.362Z"^^xsd:dateTime.
+<https://example.com#169f110a-5452-4540-a221-aa31ac5c4f93> rdf:type rdfs:Resource;
+    dcterms:identifier "169f110a-5452-4540-a221-aa31ac5c4f93";
+    rdfs:label "Contact Person Data";
+    dcterms:description "Refers to the detailed information (name, role, email, phone) of a person responsible for handling specific transactions or communications in the supply chain process.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Contact_Person_Data";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-09-23T13:52:54.378Z"^^xsd:dateTime.
+<https://example.com#b06c0614-d923-44c2-8130-fbafe16e6871> rdf:type rdfs:Resource;
+    dcterms:identifier "b06c0614-d923-44c2-8130-fbafe16e6871";
+    rdfs:label "Customer Data";
+    skos:altLabel "_DR sc";
+    dcterms:description "CUSTOMER DATA includes all information necessary to manage orders—such as identifiers, addresses, logistics preferences, and contractual conditions.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Customer_Data";
+    ex:status "accept";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-10-13T06:28:58.306Z"^^xsd:dateTime.
+<https://example.com#641e8ab9-516d-4a29-b6f5-efd07781d59a> rdf:type rdfs:Resource;
+    dcterms:identifier "641e8ab9-516d-4a29-b6f5-efd07781d59a";
+    rdfs:label "Customer Plant";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Customer_Plant";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#17aee842-7e96-456e-912e-8488117dc755> rdf:type rdfs:Resource;
+    dcterms:identifier "17aee842-7e96-456e-912e-8488117dc755";
+    rdfs:label "Customer Plant Data";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Customer_Plant_Data";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#6ab3f1c8-870d-43a8-89c0-6261465c647d> rdf:type rdfs:Resource;
+    dcterms:identifier "6ab3f1c8-870d-43a8-89c0-6261465c647d";
+    rdfs:label "Delivery Committment";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Delivery_Committment";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#151064fa-aab0-4edf-bee4-eaf4dd832100> rdf:type rdfs:Resource;
+    dcterms:identifier "151064fa-aab0-4edf-bee4-eaf4dd832100";
+    rdfs:label "Delivery Concept";
+    skos:altLabel "_DR sc";
+    dcterms:description "The deliver concept defines the terms and conditions for delivering an order to the customer. Especially partial and split delivery has to be taken into account.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Delivery_Concept";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#126cdd01-1c9b-45b1-948b-3536474e2766> rdf:type rdfs:Resource;
+    dcterms:identifier "126cdd01-1c9b-45b1-948b-3536474e2766";
+    rdfs:label "Demand Trace";
+    skos:altLabel "_DR sc";
+    dcterms:description "Demand trace is the tracking of demand from final customer requests through the supply chain, enabling visibility of demand origins and fulfillment status";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Demand_Trace";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T10:50:07.618Z"^^xsd:dateTime.
+<https://example.com#5c6d4b2d-5c7c-4890-b9d2-9085fa83dfcb> rdf:type rdfs:Resource;
+    dcterms:identifier "5c6d4b2d-5c7c-4890-b9d2-9085fa83dfcb";
+    rdfs:label "Exchange Rate Specification";
+    skos:altLabel "_DR sc";
+    dcterms:description "Exchange_Rate_Specification is structured value representing exchange rate.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Incoterms%23Exchange_Rate_Specification";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T08:24:59.201Z"^^xsd:dateTime.
+<https://example.com#0529e47e-32db-4ad0-ab2a-28a7ca04140c> rdf:type rdfs:Resource;
+    dcterms:identifier "0529e47e-32db-4ad0-ab2a-28a7ca04140c";
+    rdfs:label "In-Transit Inventory";
+    skos:altLabel "_DR sc";
+    dcterms:description "Additional lobe: Planning";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23In_Transit_Inventory";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#f29a581e-c896-41e2-a7a5-39b8b69f2a2b> rdf:type rdfs:Resource;
+    dcterms:identifier "f29a581e-c896-41e2-a7a5-39b8b69f2a2b";
+    rdfs:label "Inventory";
+    skos:altLabel "_DR sc";
+    dcterms:description "Additional lobe: Planning";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Inventory";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#b5e044b9-4532-4302-84a8-bac8324be02d> rdf:type rdfs:Resource;
+    dcterms:identifier "b5e044b9-4532-4302-84a8-bac8324be02d";
+    rdfs:label "Offer";
+    skos:altLabel "_DR sc";
+    dcterms:description "An offer is to transfer some rights to an item or to provide a service.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Incoterms%23Offer";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:03:52.920Z"^^xsd:dateTime.
+<https://example.com#f722c3a8-a764-42f7-bcad-bfb78585cf2b> rdf:type rdfs:Resource;
+    dcterms:identifier "f722c3a8-a764-42f7-bcad-bfb78585cf2b";
+    rdfs:label "Open Order";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Open_Order";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:04:08.775Z"^^xsd:dateTime.
+<https://example.com#5f8d7815-a548-47ad-ad6f-45a82797a8de> rdf:type rdfs:Resource;
+    dcterms:identifier "5f8d7815-a548-47ad-ad6f-45a82797a8de";
+    rdfs:label "Order Change Request";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Order_Change_Request";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#1d13d30c-a345-4155-a7a6-277b9d369bb0> rdf:type rdfs:Resource;
+    dcterms:identifier "1d13d30c-a345-4155-a7a6-277b9d369bb0";
+    rdfs:label "Order Confirmation";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Order_Confirmation";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#9f54cefc-33aa-4536-ac0d-45b32eb89615> rdf:type rdfs:Resource;
+    dcterms:identifier "9f54cefc-33aa-4536-ac0d-45b32eb89615";
+    rdfs:label "Mean Absolute Percentage Error";
+    skos:altLabel "MAPE";
+    dcterms:description "The mean absolute percentage error is the mean or average of the sum of all of the percentage errors for a given data set taken without regard to sign. (That is, their absolute values are summed and the average computed.) It is one measure of accuracy commonly used in quantitative methods of forecasting.";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#4ed14982-7373-4df3-b716-994ed9bea09f> rdf:type rdfs:Resource;
+    dcterms:identifier "4ed14982-7373-4df3-b716-994ed9bea09f";
+    rdfs:label "S-Curve";
+    dcterms:description "An S-curve is most frequently used to represent the product life cycle. Several different mathematical forms, such as the logistics curve, can be used to fit an S-curve to actual observed data";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2025-06-23T11:05:25.549Z"^^xsd:dateTime.
+<https://example.com#a46a45d9-bba5-4d06-bc96-3e0f9b8a6be4> rdf:type rdfs:Resource;
+    dcterms:identifier "a46a45d9-bba5-4d06-bc96-3e0f9b8a6be4";
+    rdfs:label "Turning Point";
+    dcterms:description "Any time a data pattern changes direction it can be described as having reached a turning point. For seasonal patterns these turning points are usually very predictable and can be handled by many different forecasting methods because the length of a complete season remains constant. In many cyclical data patterns the length of the cycle varies as does its magnitude. Here the identification of turning points is a particularly difficult and important task";
+    rdfs:seeAlso "N/A";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2024-11-20T10:06:57.106Z"^^xsd:dateTime.
+<https://example.com#6d221526-27f3-4992-9518-48a616518907> rdf:type rdfs:Resource;
+    dcterms:identifier "6d221526-27f3-4992-9518-48a616518907";
+    rdfs:label "Order";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Order";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#46f069ab-34e9-48f4-919b-236f578a1375> rdf:type rdfs:Resource;
+    dcterms:identifier "46f069ab-34e9-48f4-919b-236f578a1375";
+    rdfs:label "Allocated Available To Promise";
+    skos:altLabel "_DR pl";
+    dcterms:description "AATP  is a data mart  that shows data from GOAL AATP process, combining data from 3 sources: SAP, I2 Applications and LogDB.\n\nThe universe provides access to the fact tables delivered by GOAL like Availability / Allocation Planning / Seller Mapping / Coverage.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Allocated_Available_To_Promise";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#7890d77b-1e10-4c81-888a-0622259f7ac8> rdf:type rdfs:Resource;
+    dcterms:identifier "7890d77b-1e10-4c81-888a-0622259f7ac8";
+    rdfs:label "Available To Promise";
+    dcterms:description "Available to promise is a business function that provides a response to customer order inquiries, based on resource availability. It generates available quantities of the requested product, and delivery due dates.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Available_To_Promise";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2026-10-30T08:37:49.261Z"^^xsd:dateTime.
+<https://example.com#0668f213-be24-471a-8d85-ced08ac329d7> rdf:type rdfs:Resource;
+    dcterms:identifier "0668f213-be24-471a-8d85-ced08ac329d7";
+    rdfs:label "Capacity";
+    skos:altLabel "_DR pl";
+    dcterms:description "CAPACITY with respect to the Domain Semiconductor and Supply Chains Containing Semiconductor is the maximum number of products or a group of products a machine or a group of machines can produce. As soon as a machine has free capacity: 1. all lots which belongs to a priority class have to be dispatched immediately according to their priority rank.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Capacity";
+    ex:status "accept";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2026-10-28T07:15:06.723Z"^^xsd:dateTime.
+<https://example.com#6312bdca-928c-48ac-84b3-10bf785693ef> rdf:type rdfs:Resource;
+    dcterms:identifier "6312bdca-928c-48ac-84b3-10bf785693ef";
+    rdfs:label "Order Line Item";
+    skos:altLabel "_DR pl";
+    dcterms:description "Every product on the order is referenced by a record that includes quantity and a reference to which order it belongs.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Order_Line_Item";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#f8185dab-ab3a-4d20-a90e-7710647595d3> rdf:type rdfs:Resource;
+    dcterms:identifier "f8185dab-ab3a-4d20-a90e-7710647595d3";
+    rdfs:label "Performance Measure";
+    skos:altLabel "_DR pl";
+    dcterms:description "Each measure is defined by a calculation procedure. Performance measures can be blended using weights to express the importance of the different measures.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Performance_Measure";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2025-07-04T08:51:20.548Z"^^xsd:dateTime.
+<https://example.com#8b1179fe-dc77-4967-b60e-f110069d85da> rdf:type rdfs:Resource;
+    dcterms:identifier "8b1179fe-dc77-4967-b60e-f110069d85da";
+    rdfs:label "Planing Purpose";
+    skos:altLabel "_DR pl";
+    dcterms:description "The PLANNING PURPOSE specifies the objectives of a certain planning activity. It is given by a set of performance measures that are related to a set of PLANNING OBJECTS.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Planing_Purpose";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#f4d05861-1307-4305-8917-14353f96d04e> rdf:type rdfs:Resource;
+    dcterms:identifier "f4d05861-1307-4305-8917-14353f96d04e";
+    rdfs:label "Product Aggregate";
+    skos:altLabel "_DR pl";
+    dcterms:description "A PRODUCT AGGREGATE combines individual products into a few logical products groups. This results in a reduction of complexity, which enables a better overview.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Product_Aggregate";
+    ex:status "draft";
+    dcterms:created "2024-10-04"^^xsd:date;
+    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#94d6b5ce-da43-4d58-8a41-89d07c5d40a2> rdf:type rdfs:Resource;
+    dcterms:identifier "94d6b5ce-da43-4d58-8a41-89d07c5d40a2";
+    rdfs:label "Product Hierarchy";
+    dcterms:description "A PRODUCT HIERARCHY characterizes the top-down and bottom-up relationship between different product aggregates. It organizes the product aggregates according to defined criteria. A product aggregate is used to group different products based on certain criteria. The grouping criteria depend on the planning purpose (e.g. controlling, production). It is a certain view on a set of products.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Product_Hierarchy";
+    ex:status "draft";
+    dcterms:created "2024-10-10"^^xsd:date;
+    dcterms:modified "2024-10-10T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#8bc1bda0-6a02-48c8-a5c0-b04bd30b7694> rdf:type rdfs:Resource;
+    dcterms:identifier "8bc1bda0-6a02-48c8-a5c0-b04bd30b7694";
+    rdfs:label "Demand";
+    dcterms:description "Demand represents the quantity of products requested by customers.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Demand";
+    ex:status "accept";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2026-10-28T10:00:08.491Z"^^xsd:dateTime.
+<https://example.com#66a54f5f-b44b-4b99-a3c4-28ee8bf3f7d4> rdf:type rdfs:Resource;
+    dcterms:identifier "66a54f5f-b44b-4b99-a3c4-28ee8bf3f7d4";
+    rdfs:label "Demand Fulfillement";
+    skos:altLabel "_DR sc";
+    dcterms:description "The process of meeting a customer’s demand for product or services by fulfilling their request.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Demand_Fulfillement";
+    ex:status "draft";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2025-06-23T10:45:41.605Z"^^xsd:dateTime.
+<https://example.com#4da75d3b-5cab-46a0-a07d-c9a62cfcf6ae> rdf:type rdfs:Resource;
+    dcterms:identifier "4da75d3b-5cab-46a0-a07d-c9a62cfcf6ae";
+    rdfs:label "Demand Snapshot";
+    dcterms:description "A demand snapshot is a fixed capture of demand data at a given point in time. It allows comparison over time or alignment between supply and demand planning cycles.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Demand_Snapshot";
+    ex:status "draft";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2026-09-23T06:27:35.867Z"^^xsd:dateTime.
+<https://example.com#98e1dada-debf-4b11-9870-f4a00d028d73> rdf:type rdfs:Resource;
+    dcterms:identifier "98e1dada-debf-4b11-9870-f4a00d028d73";
+    rdfs:label "Open Order Book";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Open_Order_Book";
+    ex:status "draft";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2024-10-18T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#00828d2b-55c9-4046-8556-5d22873f1e0c> rdf:type rdfs:Resource;
+    dcterms:identifier "00828d2b-55c9-4046-8556-5d22873f1e0c";
+    rdfs:label "Owner";
+    skos:altLabel "_DR sc";
+    dcterms:description "Additional lobe: Planning";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Owner";
+    ex:status "draft";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2024-10-18T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#74d20cab-563a-4e9a-882b-a08c3bda856b> rdf:type rdfs:Resource;
+    dcterms:identifier "74d20cab-563a-4e9a-882b-a08c3bda856b";
+    rdfs:label "Supply Chain";
+    dcterms:description "A supply chain is the network of organizations, resources, activities, and technologies involved in the production and delivery of a product from raw materials to the final customer. Supply chain management issues have become increasingly important to the semiconductor industry due to the global distribution of facilities and increasing numbers of firms specialising in particular stages.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Supply_Chain";
+    ex:status "accept";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2026-10-12T13:10:26.253Z"^^xsd:dateTime.
+<https://example.com#d3da1b03-7392-4203-be3d-3a3173e6857e> rdf:type rdfs:Resource;
+    dcterms:identifier "d3da1b03-7392-4203-be3d-3a3173e6857e";
+    rdfs:label "User Action";
+    skos:altLabel "_DR sc";
+    dcterms:description "Activity taken by user";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23User_Action";
+    ex:status "draft";
+    dcterms:created "2024-10-18"^^xsd:date;
+    dcterms:modified "2024-10-18T10:00:00.000Z"^^xsd:dateTime.
+<https://example.com#4d933028-c44a-4557-aac5-528bd15e1ab0> rdf:type rdfs:Resource;
+    dcterms:identifier "4d933028-c44a-4557-aac5-528bd15e1ab0";
+    rdfs:label "Partner";
+    dcterms:description "Within the SC4EU project, a Partner is a Company or institute that has signed the consortium agreement";
+    rdfs:seeAlso "Participant";
+    ex:status "draft";
+    dcterms:created "2024-11-20"^^xsd:date;
+    dcterms:modified "2025-11-26T11:52:43.338Z"^^xsd:dateTime.
+<https://example.com#07327ac9-a32d-4e7f-8fbd-3197ad96d4e1> rdf:type rdfs:Resource;
+    dcterms:identifier "07327ac9-a32d-4e7f-8fbd-3197ad96d4e1";
+    rdfs:label "Active destocking";
+    skos:altLabel "Reactive stocking";
+    dcterms:description "A conscious management decision to reduce the Desired Inventory Coverage. This happened when interbank interest rates peaked after the unexpected bankruptcy of Lehman Brothers (a bank) on 15 September 2008. The result was a global wave of temporary inventory reduction.";
+    ex:status "draft";
+    dcterms:created "2024-11-20"^^xsd:date;
+    dcterms:modified "2025-04-11T06:00:36.242Z"^^xsd:dateTime.
+<https://example.com#9d5127e5-88ec-4df3-9d31-0d93b6711860> rdf:type rdfs:Resource;
+    dcterms:identifier "9d5127e5-88ec-4df3-9d31-0d93b6711860";
+    rdfs:label "Wafer Fabrication";
+    skos:altLabel "Wafer Production", "Wafer Manufacturing";
+    dcterms:description "The process of creating semiconductor wafers through various stages, including crystal growth, slicing, and polishing. Generally performed in a Front End wafer fab.";
+    ex:status "draft";
+    dcterms:created "2025-02-10"^^xsd:date;
+    dcterms:modified "2025-06-23T10:57:07.987Z"^^xsd:dateTime.
+<https://example.com#7a67f2e6-c1cc-4438-af89-eb0e6b157f13> rdf:type rdfs:Resource;
+    dcterms:identifier "7a67f2e6-c1cc-4438-af89-eb0e6b157f13";
+    rdfs:label "Supply Contract";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Supply_Contract";
+    ex:status "draft";
+    dcterms:created "2025-07-29"^^xsd:date;
+    dcterms:modified "2025-07-29T08:57:08.721Z"^^xsd:dateTime.
+<https://example.com#5879558b-dfd0-4a66-9fba-2a6fb31f1a8b> rdf:type rdfs:Resource;
+    dcterms:identifier "5879558b-dfd0-4a66-9fba-2a6fb31f1a8b";
+    rdfs:label "Supply Information";
+    skos:altLabel "_DR sc";
+    dcterms:description "Additional lobe: Planning";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Supply_Information";
+    ex:status "draft";
+    dcterms:created "2025-07-29"^^xsd:date;
+    dcterms:modified "2025-07-29T09:16:52.921Z"^^xsd:dateTime.
+<https://example.com#5e1ba6cd-17d5-4ac4-9e96-78f191c03fe7> rdf:type rdfs:Resource;
+    dcterms:identifier "5e1ba6cd-17d5-4ac4-9e96-78f191c03fe7";
+    rdfs:label "AP FCST";
+    skos:altLabel "_DR pl";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23AP_FCST";
+    ex:status "draft";
+    dcterms:created "2025-10-08"^^xsd:date;
+    dcterms:modified "2025-10-08T12:30:35.303Z"^^xsd:dateTime.
+<https://example.com#17cf55dc-a953-4ca8-ab60-4890f083347b> rdf:type rdfs:Resource;
+    dcterms:identifier "17cf55dc-a953-4ca8-ab60-4890f083347b";
+    rdfs:label "Capable-to-Promise";
+    dcterms:description "Capable-to-Promise (CTP) is a supply chain function that determines whether and when a customer order can be fulfilled by considering available production capacity, resources, materials, and manufacturing constraints.";
+    ex:status "draft";
+    dcterms:created "2026-10-30"^^xsd:date;
+    dcterms:modified "2026-10-30T08:43:07.565Z"^^xsd:dateTime.
+<https://example.com#8a4801ff-6e7f-4d97-8dc8-5406c2e7f651> rdf:type rdfs:Resource;
+    dcterms:identifier "8a4801ff-6e7f-4d97-8dc8-5406c2e7f651";
+    rdfs:label "Hyperscaler";
+    skos:altLabel "Hyperscale Data Center";
+    dcterms:description "Large-scale distributed computing center that supports high volume data processing, computing, storage services. Such data center must utilize at least 5 000 servers and 900 square meters of floor space to be classified as hyperscale,";
+    rdfs:seeAlso "url:https://www.redhat.com/en/topics/cloud-computing/what-is-a-hyperscaler";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:39:25.327Z"^^xsd:dateTime.
+<https://example.com#9965c22c-9594-4138-ac95-0c7bb8febd1d> rdf:type rdfs:Resource;
+    dcterms:identifier "9965c22c-9594-4138-ac95-0c7bb8febd1d";
+    rdfs:label "Compute";
+    dcterms:description "Processing capability that allows systems to run applications, perform calculations, analyze data and execute workloads. Compute can run on servers, virtual machines, containers, cloud instances, edge devices, supercomputers, and specialized hardware like GPUs.";
+    rdfs:seeAlso "url:https://www.hpe.com/us/en/what-is/compute.html";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:40:02.383Z"^^xsd:dateTime.
+<https://example.com#beb0e2b6-1440-4933-b287-a9a2f8f9a364> rdf:type rdfs:Resource;
+    dcterms:identifier "beb0e2b6-1440-4933-b287-a9a2f8f9a364";
+    rdfs:label "Neocloud";
+    dcterms:description "Specialized cloud infrastructure providers dedicated to AI workloads. By leveraging high-performance hardware compute accelerators—primarily GPUs—these providers support the diverse and demanding AI application needs of any organization, including enterprises, model builders, and hyperscalers. Neocloud platforms accommodate the entire AI lifecycle, from large-scale training and fine-tuning to inference, offering flexible consumption models such as on-demand access, reserved instances, and platform-as-a-service. ";
+    rdfs:seeAlso "url:https://www.cisco.com/site/us/en/learn/topics/computing/what-is-neocloud.html";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-24T11:15:47.026Z"^^xsd:dateTime.
+<https://example.com#d2e5aab2-3a61-466b-a949-b281d4953cdc> rdf:type rdfs:Resource;
+    dcterms:identifier "d2e5aab2-3a61-466b-a949-b281d4953cdc";
+    rdfs:label "GPU";
+    skos:altLabel "Graphics Processing Unit", "Videocard";
+    dcterms:description "A graphics processing unit (graphical processing unit, GPU) is an electronic circuit designed to speed computer graphics and image processing on various devices. These devices include video cards, system boards, mobile phones and personal computers (PCs).  By performing mathematical calculations rapidly, a GPU reduces the time needed for a computer to run multiple programs. This makes it an essential enabler of emerging and future technologies such as machine learning (ML), artificial intelligence (AI) and blockchain.";
+    rdfs:seeAlso "url:https://www.ibm.com/think/topics/gpu";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-24T11:34:57.803Z"^^xsd:dateTime.
+<https://example.com#4a7d9c34-5263-4b6e-b500-0ee028c01392> rdf:type rdfs:Resource;
+    dcterms:identifier "4a7d9c34-5263-4b6e-b500-0ee028c01392";
+    rdfs:label "CPU";
+    skos:altLabel "Central Processing Unit";
+    dcterms:description "A central processing unit (CPU) is the primary functional component of a computer. The CPU is an assembly of electronic circuits that run a computer’s operating system and apps and manage a variety of other computer operations.. It consists of a control unit, an arithmetic/logic unit, a register where the output of operations is temporarily stored, an interface with storage units, and input/output interfaces with peripherals.";
+    rdfs:seeAlso "url:https://www.ibm.com/think/topics/central-processing-unit";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-24T11:26:41.762Z"^^xsd:dateTime.
+<https://example.com#ba627986-6080-43e9-8fa6-15070ad27659> rdf:type rdfs:Resource;
+    dcterms:identifier "ba627986-6080-43e9-8fa6-15070ad27659";
+    rdfs:label "API";
+    skos:altLabel "Application Programming Interface";
+    dcterms:description "An application programming interface (API) is a contract that enables software to access data or invoke functionality exposed by other software.    APIs expose only the data and functionality needed for a specific interaction, keeping other internal implementation details hidden. This abstraction protects system integrity and simplifies how software components communicate.";
+    rdfs:seeAlso "url:https://www.ibm.com/think/topics/api";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:41:48.545Z"^^xsd:dateTime.
+<https://example.com#8fc48d85-89a5-44cf-838c-caa42ef290a8> rdf:type rdfs:Resource;
+    dcterms:identifier "8fc48d85-89a5-44cf-838c-caa42ef290a8";
+    rdfs:label "CUDA";
+    skos:altLabel "Compute Unified Device Architecture";
+    dcterms:description "Proprietary parallel computing platform and application programming interface (API) developed by Nvidia that allows software to use certain types of graphics processing units (GPUs) for accelerated general-purpose processing, significantly broadening their utility in artificial intelligence, scientific and high-performance computing.";
+    rdfs:seeAlso "url:https://en.wikipedia.org/wiki/CUDA";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:42:06.780Z"^^xsd:dateTime.
+<https://example.com#1bb4f9c2-08ac-4215-9360-48d9f2154e6c> rdf:type rdfs:Resource;
+    dcterms:identifier "1bb4f9c2-08ac-4215-9360-48d9f2154e6c";
+    rdfs:label "LLM";
+    skos:altLabel "Large language model";
+    dcterms:description "  Large language models (LLMs) are a category of deep learning models trained on immense amounts of data, making them capable of understanding and generating natural language and other types of content to perform a wide range of tasks. LLMs are built on a type of neural network architecture called a transformer which excels at handling sequences of words and capturing patterns in text.  LLMs work as giant statistical prediction machines that repeatedly predict the next word in a sequence. They learn patterns in their text and generate language that follows those patterns.";
+    rdfs:seeAlso "url:https://www.ibm.com/think/topics/large-language-models";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:42:23.864Z"^^xsd:dateTime.
+<https://example.com#bde43fb1-071f-48b6-b015-a0ba9e76f879> rdf:type rdfs:Resource;
+    dcterms:identifier "bde43fb1-071f-48b6-b015-a0ba9e76f879";
+    rdfs:label "Artificial Intelligence";
+    dcterms:description "Artificial Intelligence (AI) is a sub-discipline of Computer Science that focuses on creating systems capable of performing tasks that require human-like intelligence, such as learning, reasoning, and problem-solving.";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/cto/terms?iri=https%3A%2F%2Fnfdi.fiz-karlsruhe.de%2Fontology%2FNFDI_0001063";
+    ex:status "draft";
+    dcterms:created "2026-11-23"^^xsd:date;
+    dcterms:modified "2026-11-23T16:38:03.970Z"^^xsd:dateTime.
