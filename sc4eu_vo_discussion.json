@@ -3079,6 +3079,15 @@
         "timestamp": "2026-10-30T08:45:58.024Z",
         "votes": 0,
         "userVote": null
+      },
+      {
+        "id": "nugm639t8",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "I agree with the proposed definition. I’d just clarify the distinction with ATP. Both ATP and CTP can determine what quantity can be promised and by when. ATP uses on-hand inventory and planned receipts, taking existing commitments into account. If that supply is insufficient, CTP also checks whether additional production is feasible given available capacity, materials, and lead times.\n\nI’d suggest adding “CTP” as the alternative label and linking to “Available-to-Promise (ATP)” under “See also.”",
+        "timestamp": "2026-12-04T10:19:18.937Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
