@@ -2331,6 +2331,15 @@
         "timestamp": "2026-10-30T08:37:29.602Z",
         "votes": 0,
         "userVote": null
+      },
+      {
+        "id": "hk6oaws3k",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "“Available-to-Promise (ATP) is a supply chain function that determines how much of a product can be committed to new customer orders and when it can be delivered, based on on-hand inventory, planned receipts, and existing commitments.”\n\nI also support Bibi’s suggestion to link to Capable-to-Promise (CTP) under “See also.” CTP checks whether additional supply can be produced or procured in time when available supply is insufficient.",
+        "timestamp": "2026-12-04T10:18:19.850Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
