@@ -3126,6 +3126,15 @@
         "timestamp": "2026-11-24T11:23:33.314Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "uflzxuiuv",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "“A neocloud is a cloud infrastructure provider specializing in accelerated computing for AI workloads. It typically offers access to GPUs or other accelerators for model training, fine-tuning, and inference.”\n",
+        "timestamp": "2026-12-04T10:17:04.922Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
