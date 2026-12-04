@@ -1051,6 +1051,15 @@
         "mentionedUsers": [
           "7280b111-cca4-4285-9043-15f1151173dd"
         ]
+      },
+      {
+        "id": "fqpe0rrxt",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks, Felix. I agree that we can remove _DR pl from the alternative label field. Since the definition describes a group of products that use the same production resources and consume the same amount of capacity per unit, I’d suggest renaming the entry to “Aggregated Capacity Group” and using “ACG” as the alternative label.\n\nI’d also clarify the last sentence. The planning flexibility comes from adjusting the production mix within the group while keeping the same total capacity requirement for a given total volume.",
+        "timestamp": "2026-12-04T10:09:31.973Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
