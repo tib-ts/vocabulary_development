@@ -3088,7 +3088,12 @@
         "content": "> Definition taken from **HPE (Hewlett Packard Enterprise)**  \n  \n_Compute_ is a general term, HPE glossary for it provides a distinctive description giving answers to the most common questions: \n- why compute matters?  \n- types of compute?  \n- cloud and on-premise compute? ",
         "timestamp": "2026-11-24T11:15:31.230Z",
         "upvotes": [],
-        "downvotes": []
+        "downvotes": [],
+        "reactions": {
+          "thumbs_up": [
+            "50e6c2b8-247e-412a-a3c8-749132bf960d"
+          ]
+        }
       }
     ]
   },
