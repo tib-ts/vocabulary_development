@@ -3184,6 +3184,15 @@
         "timestamp": "2026-11-24T11:43:29.408Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "gsf6nh5xj",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks for adding this entry. I’d keep “CUDA” as the main label and “Compute Unified Device Architecture” as the alternative label. For the glossary, I’d suggest a shorter definition that makes the hardware scope explicit.\n\n“CUDA is NVIDIA’s proprietary parallel computing platform and programming model. It enables applications to run computations in parallel on compatible NVIDIA GPUs, for example in machine learning and scientific computing.”",
+        "timestamp": "2026-12-04T10:13:13.852Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
