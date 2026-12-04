@@ -3094,6 +3094,15 @@
             "50e6c2b8-247e-412a-a3c8-749132bf960d"
           ]
         }
+      },
+      {
+        "id": "wz1ldd4np",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks for sharing the HPE reference. I think the definition works well for the glossary. I’d suggest a small wording change to the second sentence to make it clearer how that processing capability is provided.\n\n“Compute resources include physical servers, virtual machines, and specialized hardware such as GPUs. Applications can use these resources on premises, in the cloud, or at the edge.”",
+        "timestamp": "2026-12-04T10:07:20.558Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
