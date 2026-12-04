@@ -3170,6 +3170,15 @@
         "timestamp": "2026-11-24T11:39:17.192Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "6u5idlrr0",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks for adding this entry and citing IBM. I’d keep “API” as the main label and “Application Programming Interface” as the alternative label. For the glossary, I’d suggest this shorter definition.\n\n“An application programming interface (API) defines how one software component can access data or use functions provided by another. It specifies what requests or calls can be made and what results to expect, while keeping implementation details hidden.”\n",
+        "timestamp": "2026-12-04T10:14:14.547Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
