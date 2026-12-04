@@ -3156,6 +3156,15 @@
         "timestamp": "2026-11-24T11:34:31.207Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "1i7du064j",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks for adding this entry. I’d keep “CPU” as the main label and “Central Processing Unit” as the alternative label. I’d suggest focusing the definition on what the CPU does and using “registers” in the plural.\n\n“A central processing unit (CPU) is the main general-purpose processor in a computer. It executes instructions from the operating system and applications, performs arithmetic and logical operations, and uses registers to hold data and intermediate results during execution.”",
+        "timestamp": "2026-12-04T10:15:09.067Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
