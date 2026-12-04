@@ -3142,6 +3142,15 @@
           "23966540-5922-41c9-852f-d8314ea3c17d"
         ],
         "downvotes": []
+      },
+      {
+        "id": "gyftjvum6",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "I’d suggest this shorter definition. “A graphics processing unit (GPU) is a processor designed to perform many computations in parallel. GPUs accelerate graphics rendering and are also used for workloads that benefit from parallel processing, such as machine learning and scientific computing.”",
+        "timestamp": "2026-12-04T10:16:11.259Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
