@@ -3212,6 +3212,15 @@
         "timestamp": "2026-11-24T12:03:10.776Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "plsz4vjx4",
+        "parentId": null,
+        "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
+        "content": "Thanks for adding this entry and documenting its source. I’d suggest adding “AI” as an alternative label and replacing “tasks that require human-like intelligence” with a more concrete description of what these systems can do. For example:\n\n“Artificial intelligence (AI) is a field of computer science concerned with developing systems that can perform tasks such as learning from data, reasoning, planning, and solving problems.”",
+        "timestamp": "2026-12-04T10:10:58.813Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   }
