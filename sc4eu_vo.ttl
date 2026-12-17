@@ -498,9 +498,9 @@
     skos:altLabel "_DR sc";
     dcterms:description "Exchange_Rate_Specification is structured value representing exchange rate.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Incoterms%23Exchange_Rate_Specification";
-    ex:status "draft";
+    ex:status "accept";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-11-20T08:24:59.201Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-17T14:05:29.053Z"^^xsd:dateTime.
 <https://example.com#0529e47e-32db-4ad0-ab2a-28a7ca04140c> rdf:type rdfs:Resource;
     dcterms:identifier "0529e47e-32db-4ad0-ab2a-28a7ca04140c";
     rdfs:label "In-Transit Inventory";
