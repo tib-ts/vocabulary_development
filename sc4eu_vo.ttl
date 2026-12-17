@@ -804,13 +804,13 @@
     dcterms:modified "2026-11-24T11:15:47.026Z"^^xsd:dateTime.
 <https://example.com#d2e5aab2-3a61-466b-a949-b281d4953cdc> rdf:type rdfs:Resource;
     dcterms:identifier "d2e5aab2-3a61-466b-a949-b281d4953cdc";
-    rdfs:label "GPU";
-    skos:altLabel "Graphics Processing Unit", "Videocard";
+    rdfs:label "Graphics Processing Unit";
+    skos:altLabel "GPU", "Videocard";
     dcterms:description "A graphics processing unit (GPU) is a processor designed to perform many computations in parallel. GPUs accelerate graphics rendering and are also used for workloads that benefit from parallel processing, such as machine learning and scientific computing";
     rdfs:seeAlso "url:https://www.ibm.com/think/topics/gpu";
     ex:status "draft";
     dcterms:created "2026-11-23"^^xsd:date;
-    dcterms:modified "2026-12-17T14:15:23.498Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-17T14:16:27.363Z"^^xsd:dateTime.
 <https://example.com#4a7d9c34-5263-4b6e-b500-0ee028c01392> rdf:type rdfs:Resource;
     dcterms:identifier "4a7d9c34-5263-4b6e-b500-0ee028c01392";
     rdfs:label "CPU";
