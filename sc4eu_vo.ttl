@@ -207,9 +207,9 @@
     skos:altLabel "_DR pl";
     dcterms:description "EDGE in the supply chain refers to the use of edge computing technologies to process data closer to where it is generated—such as warehouses, factories, vehicles or others —rather than relying on centralized cloud systems. By enabling real-time data analysis and decision-making at the 'edge' of the network, companies can reduce latency, enhance operational responsiveness, and improve visibility across the supply chain.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Edge";
-    ex:status "draft";
+    ex:status "accept";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-17T14:01:24.753Z"^^xsd:dateTime.
 <https://example.com#517f5c4a-195e-4d71-9748-b81848e9a445> rdf:type rdfs:Resource;
     dcterms:identifier "517f5c4a-195e-4d71-9748-b81848e9a445";
     rdfs:label "Marketing Demand";
