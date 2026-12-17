@@ -3179,7 +3179,12 @@
         "upvotes": [
           "23966540-5922-41c9-852f-d8314ea3c17d"
         ],
-        "downvotes": []
+        "downvotes": [],
+        "reactions": {
+          "smile": [
+            "23966540-5922-41c9-852f-d8314ea3c17d"
+          ]
+        }
       },
       {
         "id": "wb38yz6s4",
