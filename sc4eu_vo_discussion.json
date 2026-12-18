@@ -304,6 +304,19 @@
           "23966540-5922-41c9-852f-d8314ea3c17d"
         ],
         "downvotes": []
+      },
+      {
+        "id": "sgkv45nbw",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "@{e1384413-730e-4264-a780-53d0c596a43a} and @{9b724139-7c0f-46f0-9743-c04234325ce5} what about the following definition: _Underutilization refers to the unused portion of available capacity, measured relative to a defined baseline, such as effective capacity, nameplate/maximum capacity, or a desired utilization rate. It can be expressed either as a percentage or in capacity units, noting that in industrial practice the baseline is typically effective capacity or a target utilization rate rather than theoretical maximum capacity._ ",
+        "timestamp": "2026-12-18T12:55:09.434Z",
+        "mentionedUsers": [
+          "9b724139-7c0f-46f0-9743-c04234325ce5",
+          "e1384413-730e-4264-a780-53d0c596a43a"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
