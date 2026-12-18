@@ -446,7 +446,11 @@
         "id": "w1ahfti42",
         "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
         "content": "Curation refers to the activity of cleaning, validating, or processing data within the supply chain. It ensures that data (such as orders, inventory, customers, etc.) are complete, accurate, and usable.",
-        "timestamp": "2025-06-23T10:40:52.508Z"
+        "timestamp": "2025-06-23T10:40:52.508Z",
+        "upvotes": [
+          "b0ff2c71-f336-48f9-aca2-6af6acb17ad9"
+        ],
+        "downvotes": []
       },
       {
         "id": "wmji6xfzc",
