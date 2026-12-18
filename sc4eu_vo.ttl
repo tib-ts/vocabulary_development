@@ -45,10 +45,10 @@
 <https://example.com#96e3059c-540c-4b03-b13c-71573c598596> rdf:type rdfs:Resource;
     dcterms:identifier "96e3059c-540c-4b03-b13c-71573c598596";
     rdfs:label "Bullwhip Effect";
-    dcterms:description "The bullwhip effect refers to demand distortions that amplify as information moves upstream in the supply chain, often due to forecast updates, order batching, and demand signal processing.";
+    dcterms:description "The bullwhip effect refers to the amplification of demand variability as orders move upstream through the supply chain. It is typically driven by demand forecast updates, inventory adjustments, order batching, price fluctuations, and shortage gaming, leading to excessive inventory, stockouts, and increased supply chain costs.";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-11-25T07:34:51.308Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-18T09:34:58.778Z"^^xsd:dateTime.
 <https://example.com#2af7f230-5f50-4c49-810c-b3f99d447455> rdf:type rdfs:Resource;
     dcterms:identifier "2af7f230-5f50-4c49-810c-b3f99d447455";
     rdfs:label "Demand Short-Term ";
