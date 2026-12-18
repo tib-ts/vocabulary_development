@@ -37,11 +37,10 @@
 <https://example.com#c557f155-90db-4dc2-9ba1-f5020625cbba> rdf:type rdfs:Resource;
     dcterms:identifier "c557f155-90db-4dc2-9ba1-f5020625cbba";
     rdfs:label "Underutilization ";
-    skos:altLabel "Desired Utilization Rate (DUR)";
     dcterms:description "Use of capacity at a level that is lower than desired. ";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-09-06T05:27:36.181Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-18T12:50:42.109Z"^^xsd:dateTime.
 <https://example.com#96e3059c-540c-4b03-b13c-71573c598596> rdf:type rdfs:Resource;
     dcterms:identifier "96e3059c-540c-4b03-b13c-71573c598596";
     rdfs:label "Bullwhip Effect";
