@@ -452,7 +452,11 @@
         "id": "wmji6xfzc",
         "author_uuid": "e1384413-730e-4264-a780-53d0c596a43a",
         "content": "I propose to adopt Claude's",
-        "timestamp": "2026-01-28T13:55:07.962Z"
+        "timestamp": "2026-01-28T13:55:07.962Z",
+        "upvotes": [
+          "b0ff2c71-f336-48f9-aca2-6af6acb17ad9"
+        ],
+        "downvotes": []
       }
     ]
   },
