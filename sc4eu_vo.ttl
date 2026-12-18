@@ -848,8 +848,9 @@
 <https://example.com#bde43fb1-071f-48b6-b015-a0ba9e76f879> rdf:type rdfs:Resource;
     dcterms:identifier "bde43fb1-071f-48b6-b015-a0ba9e76f879";
     rdfs:label "Artificial Intelligence";
-    dcterms:description "Artificial Intelligence (AI) is a sub-discipline of Computer Science that focuses on creating systems capable of performing tasks that require human-like intelligence, such as learning, reasoning, and problem-solving.";
+    skos:altLabel "AI";
+    dcterms:description "Artificial intelligence (AI) is a field of computer science concerned with developing systems that can perform tasks such as learning from data, reasoning, planning, and solving problems.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/cto/terms?iri=https%3A%2F%2Fnfdi.fiz-karlsruhe.de%2Fontology%2FNFDI_0001063";
     ex:status "draft";
     dcterms:created "2026-11-23"^^xsd:date;
-    dcterms:modified "2026-11-23T16:38:03.970Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-18T08:16:59.104Z"^^xsd:dateTime.
