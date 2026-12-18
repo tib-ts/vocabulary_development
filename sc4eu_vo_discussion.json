@@ -374,6 +374,21 @@
         "mentionedUsers": [
           "e1384413-730e-4264-a780-53d0c596a43a"
         ]
+      },
+      {
+        "id": "nbbnwvuks",
+        "parentId": null,
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "The vote on the following definition: \"_The bullwhip effect refers to demand distortions that amplify as information moves upstream in the supply chain, often due to forecast updates, order batching, and demand signal processing_.\" was rejected:\n- @{ab1cdf91-0c50-468c-83b0-501edb61b85a} regards inventory adjustments as the main driver of the bullwhip effect and would like to expand the definition to include actual and expected final demand, as well as the resulting changes in inventory levels along the supply chain.\n- @{e1384413-730e-4264-a780-53d0c596a43a} agrees with @{ab1cdf91-0c50-468c-83b0-501edb61b85a} and argues that the inventory effect – even though, according to @{9b724139-7c0f-46f0-9743-c04234325ce5}, it is included in ‘demand signal processing’ – should be explicitly mentioned in the definition.\n- @{f9fd81a5-d99d-4cbe-b5fa-d63775e6a91e} proposes a more precise and comprehensive reformulation that focuses on the amplification of order variability, lists all four classic causes according to Lee et al., and clearly distinguishes the consequences from them. \nTo reconcile these views, I propose the definition that you now find in the Term Details.\n**What do you think?**\n\n\n     ",
+        "timestamp": "2026-12-18T09:31:13.014Z",
+        "mentionedUsers": [
+          "f9fd81a5-d99d-4cbe-b5fa-d63775e6a91e",
+          "ab1cdf91-0c50-468c-83b0-501edb61b85a",
+          "9b724139-7c0f-46f0-9743-c04234325ce5",
+          "e1384413-730e-4264-a780-53d0c596a43a"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
