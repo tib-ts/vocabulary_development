@@ -67,11 +67,11 @@
 <https://example.com#45b1a74f-a7f1-42e4-9f4f-fc1cb90df1ba> rdf:type rdfs:Resource;
     dcterms:identifier "45b1a74f-a7f1-42e4-9f4f-fc1cb90df1ba";
     rdfs:label "Curation";
-    dcterms:description "A planned process in which existing data is collected, organized, and improved in preparation for subsequent use.";
+    dcterms:description "Curation refers to the activity of cleaning, validating, or processing data within the supply chain. It ensures that data (such as orders, inventory, customers, etc.) are complete, accurate, and usable.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/sepio/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FSEPIO_0000131";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2026-12-17T14:28:14.684Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-18T08:18:09.046Z"^^xsd:dateTime.
 <https://example.com#45bc671c-15a1-4ee0-931e-af2f6dd3f08f> rdf:type rdfs:Resource;
     dcterms:identifier "45bc671c-15a1-4ee0-931e-af2f6dd3f08f";
     rdfs:label "Semantic Web Standards";
