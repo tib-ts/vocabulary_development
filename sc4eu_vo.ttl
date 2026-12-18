@@ -841,10 +841,10 @@
     dcterms:identifier "1bb4f9c2-08ac-4215-9360-48d9f2154e6c";
     rdfs:label "Large language model";
     skos:altLabel "LLM";
-    dcterms:description "A large language model (LLM) is a deep learning model trained on large amounts of text to perform language tasks such as summarization, translation, and question answering. Generative LLMs typically produce text one token at a time, with each token representing a word, part of a word, or another unit such as punctuation.A large language model (LLM) is a deep learning model trained on large amounts of text to perform language tasks such as summarization, translation, and question answering. Generative LLMs typically produce text one token at a time, with each token representing a word, part of a word, or another unit such as punctuation.";
+    dcterms:description "A large language model (LLM) is a deep learning model trained on large amounts of text to perform language tasks such as summarization, translation, and question answering. Generative LLMs typically produce text one token at a time, with each token representing a word, part of a word, or another unit such as punctuation.";
     ex:status "draft";
     dcterms:created "2026-11-23"^^xsd:date;
-    dcterms:modified "2026-12-18T08:02:55.184Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-18T08:03:11.606Z"^^xsd:dateTime.
 <https://example.com#bde43fb1-071f-48b6-b015-a0ba9e76f879> rdf:type rdfs:Resource;
     dcterms:identifier "bde43fb1-071f-48b6-b015-a0ba9e76f879";
     rdfs:label "Artificial Intelligence";
