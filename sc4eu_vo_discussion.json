@@ -163,6 +163,15 @@
         "timestamp": "2026-12-21T17:05:02.791Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "sy849k3xz",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "what about the follwing definition: \"T_rue demand refers to the actual end market need for a product, independent of distortions caused by safety stocks, ordering behavior, or supply constraints traversing the supply chain. In constrained situations, customer orders are not a good indicator of true demand; instead, demand visibility efforts aim to reconstruct or approximate it to support better planning, avoiding over- or under-capacity, smoothing production schedules, and ensuring strategic alignment of resources._\"",
+        "timestamp": "2026-12-21T17:05:38.295Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
