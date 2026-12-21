@@ -2413,7 +2413,11 @@
         "id": "qko7rxy1c",
         "author_uuid": "7a72f437-2cd6-418d-af2f-34725871d594",
         "content": "ATP (Available to promise) is todays and future (weeks) Availability of products for demand fulfillment and order promising.",
-        "timestamp": "2026-01-21T16:30:15.070Z"
+        "timestamp": "2026-01-21T16:30:15.070Z",
+        "upvotes": [
+          "b0ff2c71-f336-48f9-aca2-6af6acb17ad9"
+        ],
+        "downvotes": []
       },
       {
         "id": "wfnff2d7e",
