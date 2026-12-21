@@ -318,12 +318,11 @@
 <https://example.com#5e8e7a2c-5de6-4a74-a250-cc7195bbbe50> rdf:type rdfs:Resource;
     dcterms:identifier "5e8e7a2c-5de6-4a74-a250-cc7195bbbe50";
     rdfs:label "Sales Demand";
-    skos:altLabel "_DR pl";
-    dcterms:description "Not Available";
+    dcterms:description "Sales demand is the unconstrained quantity of a product that a sales organization expects or commits to sell over a given period—combining firm customer orders, forecasts, and targets—serving as the baseline for supply chain planning rather than actual, capacity-constrained sales.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Sales_Demand";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-06-23T11:04:23.449Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-21T16:59:24.666Z"^^xsd:dateTime.
 <https://example.com#b7277f2f-cef0-4188-81b8-be78f4869e56> rdf:type rdfs:Resource;
     dcterms:identifier "b7277f2f-cef0-4188-81b8-be78f4869e56";
     rdfs:label "Supply Demand Match";
