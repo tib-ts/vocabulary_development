@@ -1913,6 +1913,18 @@
         "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
         "content": "An analog IC processes continuous signals, as opposed to digital ICs. They are used for tasks like amplification, filtering, and voltage regulation.",
         "timestamp": "2025-06-23T10:31:55.937Z"
+      },
+      {
+        "id": "glyslvue2",
+        "parentId": null,
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "@{50e6c2b8-247e-412a-a3c8-749132bf960d} ok, what do think about the follwoing revision: _A semiconductor device that processes continuous signals (unlike digital ICs) for functions such as amplification, filtering, modulation, and voltage regulation_",
+        "timestamp": "2026-12-21T16:35:44.082Z",
+        "mentionedUsers": [
+          "50e6c2b8-247e-412a-a3c8-749132bf960d"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
