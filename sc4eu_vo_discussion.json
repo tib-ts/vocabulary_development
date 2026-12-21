@@ -2407,7 +2407,11 @@
         "id": "odn3ue8yl",
         "author_uuid": "ee13a19c-e24e-43a4-a5f1-272e52832ac2",
         "content": "Available-to-Promise (ATP) is a supply chain concept that calculates the quantity of a product that can be committed to new customer orders, based on current inventory, planned production, and existing commitments. It helps companies provide reliable delivery dates without overpromising. (Maybe also add the term Capable-to-Promise; (and add the comparison?))",
-        "timestamp": "2025-12-05T08:27:10.790Z"
+        "timestamp": "2025-12-05T08:27:10.790Z",
+        "upvotes": [
+          "b0ff2c71-f336-48f9-aca2-6af6acb17ad9"
+        ],
+        "downvotes": []
       },
       {
         "id": "qko7rxy1c",
