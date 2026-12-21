@@ -172,6 +172,15 @@
         "timestamp": "2026-12-21T17:05:38.295Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "oy7d5b4oc",
+        "parentId": "2pz07sd49",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "here you find the **previous version as reference**: \"_True demand refers to the actual end market need for a product. True demand is independent of any distortions caused by safety stocks, ordering behavior, or supply constraints traversing the supply chain. In constrained situations, customer orders are not a good indicator of true demand. Instead, demand visibility efforts aim to reconstruct or approximate true demand to support better planning and long-term capacity decisions._\"",
+        "timestamp": "2026-12-21T17:07:11.708Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
