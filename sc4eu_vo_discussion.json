@@ -673,6 +673,15 @@
         "timestamp": "2026-09-22T10:32:36.837Z",
         "votes": 0,
         "userVote": null
+      },
+      {
+        "id": "jjc9xhrqo",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "I have changed the definition from: \"_A fab (short for fabrication plant) is a manufacturing facility where semiconductor wafers (discs containing integrated circuits) are produced._\" \nTo: \"_**A fab (short for fabrication plant) is a manufacturing facility where silicon wafers are processed to create integrated circuits (ICs).**_\"",
+        "timestamp": "2026-12-21T16:40:45.230Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
