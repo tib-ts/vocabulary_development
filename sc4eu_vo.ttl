@@ -15,10 +15,10 @@
 <https://example.com#ac8ec0bb-4558-4b19-81b0-c848f4a048fb> rdf:type rdfs:Resource;
     dcterms:identifier "ac8ec0bb-4558-4b19-81b0-c848f4a048fb";
     rdfs:label "True Demand";
-    dcterms:description "True demand refers to the actual end market need for a product. True demand is independent of any distortions caused by safety stocks, ordering behavior, or supply constraints traversing the supply chain. In constrained situations, customer orders are not a good indicator of true demand. Instead, demand visibility efforts aim to reconstruct or approximate true demand to support better planning and long-term capacity decisions.";
+    dcterms:description "True demand refers to the actual end market need for a product, independent of distortions caused by safety stocks, ordering behavior, or supply constraints traversing the supply chain. In constrained situations, customer orders are not a good indicator of true demand; instead, demand visibility efforts aim to reconstruct or approximate it to support better planning, avoiding over- or under-capacity, smoothing production schedules, and ensuring strategic alignment of resources.";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2026-06-11T08:48:00.720Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-21T17:08:17.346Z"^^xsd:dateTime.
 <https://example.com#f47de173-cd8e-48c7-8d39-906648d3aef2> rdf:type rdfs:Resource;
     dcterms:identifier "f47de173-cd8e-48c7-8d39-906648d3aef2";
     rdfs:label "Desired Inventory Coverage ";
