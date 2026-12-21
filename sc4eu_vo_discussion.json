@@ -2441,6 +2441,15 @@
         "timestamp": "2026-12-04T10:18:19.850Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "dj87mu6rt",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "I came up with a revised definition that considers your comments (hopefully): _Available-to-Promise (ATP) is a supply chain function that determines how much of a product can be committed to new customer orders and when it can be delivered, based on on-hand inventory, planned receipts, and existing commitments._) ok?",
+        "timestamp": "2026-12-21T16:52:02.495Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
