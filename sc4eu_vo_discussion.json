@@ -1560,6 +1560,15 @@
         "author_uuid": "7a72f437-2cd6-418d-af2f-34725871d594",
         "content": "A SALES DEMAND is a request for a specific product or service that can have different triggers. Either demand exists explicitly in form of customer orders or implicitly as expected customer need that have to be fulfilled by the semiconductor supply chain.",
         "timestamp": "2026-01-22T12:48:00.585Z"
+      },
+      {
+        "id": "xk42wakv4",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "I added following definition: \"_Sales demand is the unconstrained quantity of a product that a sales organization expects or commits to sell over a given period—combining firm customer orders, forecasts, and targets—serving as the baseline for supply chain planning rather than actual, capacity-constrained sales_.\" ok?",
+        "timestamp": "2026-12-21T16:59:57.369Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
