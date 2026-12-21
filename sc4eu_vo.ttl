@@ -100,10 +100,9 @@
     rdfs:label "Fab";
     skos:altLabel "Fabrication plant; Frontend";
     dcterms:description "A fab (short for fabrication plant) is a manufacturing facility where silicon wafers are processed to create integrated circuits (ICs).";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Fab";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2026-12-21T16:41:44.335Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-21T16:41:56.296Z"^^xsd:dateTime.
 <https://example.com#0c8d7d97-2f0c-489e-9820-ee8647850254> rdf:type rdfs:Resource;
     dcterms:identifier "0c8d7d97-2f0c-489e-9820-ee8647850254";
     rdfs:label "Front End";
