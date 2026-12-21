@@ -1080,6 +1080,18 @@
         "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
         "content": "In this context, the business cycle refers to the periodic fluctuations in economic activity, which influence semiconductor demand due to their sensitivity to consumer electronics and industrial investment.",
         "timestamp": "2025-06-23T10:35:32.725Z"
+      },
+      {
+        "id": "ztddfrrok",
+        "parentId": null,
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "@{50e6c2b8-247e-412a-a3c8-749132bf960d} , what do think about the follwoing revision: _The business cycle refers to recurring fluctuations in economic activity of varying length and magnitude that drive shifts in semiconductor demand, particularly through changes in consumer electronics and industrial investment._ ",
+        "timestamp": "2026-12-21T16:33:04.640Z",
+        "mentionedUsers": [
+          "50e6c2b8-247e-412a-a3c8-749132bf960d"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
