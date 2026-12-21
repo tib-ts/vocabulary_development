@@ -2473,6 +2473,18 @@
         ],
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "cd5gn38z0",
+        "parentId": "eeax8mscz",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "@{7a72f437-2cd6-418d-af2f-34725871d594} ",
+        "timestamp": "2026-12-21T16:53:00.559Z",
+        "mentionedUsers": [
+          "7a72f437-2cd6-418d-af2f-34725871d594"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
