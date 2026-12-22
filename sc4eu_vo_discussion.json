@@ -2838,7 +2838,11 @@
         "id": "lv4sm2axk",
         "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
         "content": "Demand fulfilment refers to the set of processes by which a company responds to customer demand by delivering products or services. In the semiconductor supply chain, it includes order promising, product allocation, scheduling, and ensuring timely delivery.\nIt represents the interface between the supply chain and external customers, ensuring that demand is met in accordance with business rules and available resources. It represents the interface between the supply chain and its external customers.”\nIt also connects closely with Available to Promise (ATP) mechanisms that decide what can be committed to customers based on current and projected inventory and capacity.",
-        "timestamp": "2025-06-23T10:45:41.605Z"
+        "timestamp": "2025-06-23T10:45:41.605Z",
+        "upvotes": [
+          "b0ff2c71-f336-48f9-aca2-6af6acb17ad9"
+        ],
+        "downvotes": []
       },
       {
         "id": "xr7fanduh",
