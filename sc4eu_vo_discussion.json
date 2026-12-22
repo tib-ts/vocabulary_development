@@ -2848,6 +2848,18 @@
         "timestamp": "2026-12-22T08:03:57.620Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "hnzoq9tx6",
+        "parentId": "xr7fanduh",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "@{50e6c2b8-247e-412a-a3c8-749132bf960d}. see definition in the term details",
+        "timestamp": "2026-12-22T08:05:08.450Z",
+        "mentionedUsers": [
+          "50e6c2b8-247e-412a-a3c8-749132bf960d"
+        ],
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
