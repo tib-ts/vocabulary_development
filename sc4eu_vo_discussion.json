@@ -1746,6 +1746,15 @@
         "timestamp": "2026-12-22T14:26:45.946Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "2mz7aem1m",
+        "parentId": "yuadb9951",
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "previous definition for reference: _Targets are prescribed values for the different performance measures._",
+        "timestamp": "2026-12-22T14:27:12.831Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
