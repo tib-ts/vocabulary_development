@@ -2258,6 +2258,15 @@
         "author_uuid": "e1384413-730e-4264-a780-53d0c596a43a",
         "content": "How can such demand be tracked? Is that the actual unit that is being traced? Or is this on aggregate level?",
         "timestamp": "2026-01-28T13:38:07.738Z"
+      },
+      {
+        "id": "bmzz9h28e",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "I came up with a revised definition. See details. Ok?",
+        "timestamp": "2026-12-22T08:13:40.694Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
