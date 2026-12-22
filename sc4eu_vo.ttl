@@ -844,11 +844,3 @@
     ex:status "draft";
     dcterms:created "2026-11-23"^^xsd:date;
     dcterms:modified "2026-12-18T08:16:59.104Z"^^xsd:dateTime.
-<https://example.com#394e06d7-d161-468a-9179-1edd37760c61> rdf:type rdfs:Resource;
-    dcterms:identifier "394e06d7-d161-468a-9179-1edd37760c61";
-    rdfs:label "Demand";
-    dcterms:description "Demand is the quantified need or supply chain/production request for a specific product, product group, or service over a specified time period. It exists either explicitly (e.g., customer orders or EDI forecasts) or implicitly as expected customer need (e.g., forecasts), and drives supply chain planning, capacity decisions, and fulfilment.";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Demand";
-    ex:status "draft";
-    dcterms:created "2026-12-22"^^xsd:date;
-    dcterms:modified "2026-12-22T08:44:02.612Z"^^xsd:dateTime.
