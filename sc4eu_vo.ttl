@@ -440,12 +440,11 @@
 <https://example.com#6ab3f1c8-870d-43a8-89c0-6261465c647d> rdf:type rdfs:Resource;
     dcterms:identifier "6ab3f1c8-870d-43a8-89c0-6261465c647d";
     rdfs:label "Delivery Committment";
-    skos:altLabel "_DR sc";
-    dcterms:description "Not Available";
+    dcterms:description "DELIVERY COMMITMENT refers to the agreed-upon date or timeframe by which a product, service, or solution is promised to be delivered to a customer. It is a key component of supply chain, project management, and customer service operations, ensuring alignment between supplier capabilities and customer expectations.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-GDM%23Delivery_Committment";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T14:16:08.118Z"^^xsd:dateTime.
 <https://example.com#151064fa-aab0-4edf-bee4-eaf4dd832100> rdf:type rdfs:Resource;
     dcterms:identifier "151064fa-aab0-4edf-bee4-eaf4dd832100";
     rdfs:label "Delivery Concept";
