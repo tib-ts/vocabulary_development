@@ -336,12 +336,11 @@
 <https://example.com#214144da-cbaa-4950-ac65-70c46ded293f> rdf:type rdfs:Resource;
     dcterms:identifier "214144da-cbaa-4950-ac65-70c46ded293f";
     rdfs:label "Vertex";
-    skos:altLabel "_DR pl";
-    dcterms:description "Not Available";
+    dcterms:description "Vertex (Vertex Inc.) is an enterprise tax software platform and solution provider integrated into supply chain and ERP systems to automate indirect tax management. It enables businesses to calculate, manage, and report indirect taxes—such as sales tax, VAT, and GST—at the relevant points across the supply chain, from procurement to distribution, supporting financial accuracy and regulatory compliance.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Vertex";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-11-20T10:05:04.910Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T14:30:43.153Z"^^xsd:dateTime.
 <https://example.com#f7637daf-b71b-4ced-8b54-888c21a4ed22> rdf:type rdfs:Resource;
     dcterms:identifier "f7637daf-b71b-4ced-8b54-888c21a4ed22";
     rdfs:label "Technology Node Group";
