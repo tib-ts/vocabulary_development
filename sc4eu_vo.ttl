@@ -665,12 +665,11 @@
 <https://example.com#66a54f5f-b44b-4b99-a3c4-28ee8bf3f7d4> rdf:type rdfs:Resource;
     dcterms:identifier "66a54f5f-b44b-4b99-a3c4-28ee8bf3f7d4";
     rdfs:label "Demand Fulfillement";
-    skos:altLabel "_DR sc";
-    dcterms:description "The process of meeting a customer’s demand for product or services by fulfilling their request.";
+    dcterms:description "Demand fulfilment refers to the set of processes by which a company responds to customer demand by delivering products or services. Acting as the interface between the supply chain and external customers, it encompasses order promising, product allocation, scheduling, and ensuring timely delivery in accordance with business rules and available resources. In the semiconductor supply chain, it connects closely with Available-to-Promise (ATP) and Capable-to-Promise (CTP) mechanisms to determine what can be committed based on on-hand inventory, planned receipts, existing commitments, and available production capacity.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Demand_Fulfillement";
     ex:status "draft";
     dcterms:created "2024-10-18"^^xsd:date;
-    dcterms:modified "2025-06-23T10:45:41.605Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T08:04:16.704Z"^^xsd:dateTime.
 <https://example.com#4da75d3b-5cab-46a0-a07d-c9a62cfcf6ae> rdf:type rdfs:Resource;
     dcterms:identifier "4da75d3b-5cab-46a0-a07d-c9a62cfcf6ae";
     rdfs:label "Demand Snapshot";
