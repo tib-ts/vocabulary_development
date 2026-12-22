@@ -50,11 +50,11 @@
     dcterms:modified "2026-12-18T09:34:58.778Z"^^xsd:dateTime.
 <https://example.com#2af7f230-5f50-4c49-810c-b3f99d447455> rdf:type rdfs:Resource;
     dcterms:identifier "2af7f230-5f50-4c49-810c-b3f99d447455";
-    rdfs:label "Demand Short-Term ";
+    rdfs:label "Short-Term Demand";
     dcterms:description "Short-term demand refers to forecasted or actual demand over a short planning horizon—typically days or weeks. It is used for near-term scheduling and order fulfilment decisions.";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-11-25T11:57:12.320Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T08:22:36.336Z"^^xsd:dateTime.
 <https://example.com#45614f02-6c70-4fcf-811d-1fee1713658b> rdf:type rdfs:Resource;
     dcterms:identifier "45614f02-6c70-4fcf-811d-1fee1713658b";
     rdfs:label "Semantic Technology";
