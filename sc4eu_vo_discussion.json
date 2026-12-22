@@ -2267,6 +2267,15 @@
         "timestamp": "2026-12-22T08:13:40.694Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "6s7sbr7e2",
+        "parentId": "bmzz9h28e",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "for reference the previous definition: _Demand trace is the tracking of demand from final customer requests through the supply chain, enabling visibility of demand origins and fulfillment status_",
+        "timestamp": "2026-12-22T08:14:11.963Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
