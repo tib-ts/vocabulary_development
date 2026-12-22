@@ -1672,6 +1672,15 @@
         "timestamp": "2026-12-22T08:17:46.864Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "cn0larazy",
+        "parentId": "6k0i0z0s7",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "here is the previous definition for reference: _Supply and demand match when sufficient materials exist to cover material demand while taking available capacity into account._",
+        "timestamp": "2026-12-22T08:18:10.743Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
