@@ -544,12 +544,11 @@
 <https://example.com#6d221526-27f3-4992-9518-48a616518907> rdf:type rdfs:Resource;
     dcterms:identifier "6d221526-27f3-4992-9518-48a616518907";
     rdfs:label "Order";
-    skos:altLabel "_DR pl";
-    dcterms:description "Not Available";
+    dcterms:description "Infineon Admin 334 days ago  An ORDER is a confirmation of a transaction (a receipt), which can contain multiple line items, each represented by an Offer that has been accepted by the customer.  0 0 Robert 328 days ago  The Order is the information carrier that the customer sends to his supplier. It can be based on a preceding offer made by the supplier to the customer. It is often followed by an order confirmation that the supplier sends to the customer.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Order";
     ex:status "draft";
     dcterms:created "2024-10-04"^^xsd:date;
-    dcterms:modified "2024-10-04T10:00:00.000Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T14:19:02.516Z"^^xsd:dateTime.
 <https://example.com#46f069ab-34e9-48f4-919b-236f578a1375> rdf:type rdfs:Resource;
     dcterms:identifier "46f069ab-34e9-48f4-919b-236f578a1375";
     rdfs:label "Allocated Available To Promise";
