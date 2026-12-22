@@ -209,12 +209,11 @@
 <https://example.com#517f5c4a-195e-4d71-9748-b81848e9a445> rdf:type rdfs:Resource;
     dcterms:identifier "517f5c4a-195e-4d71-9748-b81848e9a445";
     rdfs:label "Marketing Demand";
-    skos:altLabel "_DR pl";
     dcterms:description "MARKETING DEMAND is a supply chain or production request for a specific product, product group or service, coming from the market. Either demand exists explicitly in form of customer need (e.g. orders or EDI forecast) or implicitly as expected customer need.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Marketing_Demand";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2026-12-22T08:15:30.558Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T08:15:40.750Z"^^xsd:dateTime.
 <https://example.com#c44016c0-d377-4a93-9f22-57bbda510700> rdf:type rdfs:Resource;
     dcterms:identifier "c44016c0-d377-4a93-9f22-57bbda510700";
     rdfs:label "nEWs";
