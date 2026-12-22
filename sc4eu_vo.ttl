@@ -370,11 +370,10 @@
 <https://example.com#5ec8e410-2180-4a1a-87c2-30e68a684555> rdf:type rdfs:Resource;
     dcterms:identifier "5ec8e410-2180-4a1a-87c2-30e68a684555";
     rdfs:label "Capacity Utilization";
-    dcterms:description "Not Available";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/scor/terms?iri=http%3A%2F%2Fpurl.org%2Feis%2Fvocab%2Fscor%23hasMetricAM_9";
+    dcterms:description "Capacity utilization is the ratio of the actual production rate to the maximum possible production rate (often constrained by system bottlenecks), measuring how intensively a resource is being used.";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-04-23T09:37:26.512Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T07:58:21.032Z"^^xsd:dateTime.
 <https://example.com#763f9faa-f1e1-4265-ae07-b65eafc9b570> rdf:type rdfs:Resource;
     dcterms:identifier "763f9faa-f1e1-4265-ae07-b65eafc9b570";
     rdfs:label "inventory target";
