@@ -1414,6 +1414,15 @@
         "author_uuid": "7a72f437-2cd6-418d-af2f-34725871d594",
         "content": "PLANNING is an activity with the purpose to determine a plan. Planning is associated with goals, represented by objective functions to be optimized.",
         "timestamp": "2026-01-22T12:40:16.635Z"
+      },
+      {
+        "id": "h67chf21f",
+        "parentId": null,
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "I have added a defiinition that combines both comments. Ok?",
+        "timestamp": "2026-12-22T14:23:46.322Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
