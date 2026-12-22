@@ -437,15 +437,6 @@
     ex:status "accept";
     dcterms:created "2024-08-01"^^xsd:date;
     dcterms:modified "2026-10-13T06:28:58.306Z"^^xsd:dateTime.
-<https://example.com#641e8ab9-516d-4a29-b6f5-efd07781d59a> rdf:type rdfs:Resource;
-    dcterms:identifier "641e8ab9-516d-4a29-b6f5-efd07781d59a";
-    rdfs:label "Customer Plant";
-    skos:altLabel "_DR sc";
-    dcterms:description "Not Available";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Customer_Plant";
-    ex:status "draft";
-    dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2024-08-01T10:00:00.000Z"^^xsd:dateTime.
 <https://example.com#17aee842-7e96-456e-912e-8488117dc755> rdf:type rdfs:Resource;
     dcterms:identifier "17aee842-7e96-456e-912e-8488117dc755";
     rdfs:label "Customer Plant Data";
