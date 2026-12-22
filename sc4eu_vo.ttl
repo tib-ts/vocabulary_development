@@ -233,12 +233,11 @@
 <https://example.com#059720b0-2438-47d0-a07d-14350ba1580c> rdf:type rdfs:Resource;
     dcterms:identifier "059720b0-2438-47d0-a07d-14350ba1580c";
     rdfs:label "Planning";
-    skos:altLabel "_DR pl";
-    dcterms:description "Not Available";
+    dcterms:description "Planning is the set of activities that determines a plan to align supply capabilities with demand requirements over different time horizons under capacity, material, and lead-time constraints, optimizing defined goals (objective functions) such as delivery reliability and fab performance.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-DF%23Planning";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-06-23T12:38:15.247Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T14:23:16.132Z"^^xsd:dateTime.
 <https://example.com#5964a671-3e1f-4718-9a7f-17c01614d745> rdf:type rdfs:Resource;
     dcterms:identifier "5964a671-3e1f-4718-9a7f-17c01614d745";
     rdfs:label "Planning Constraint";
