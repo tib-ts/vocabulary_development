@@ -504,6 +504,15 @@
         "timestamp": "2026-12-22T08:11:37.936Z",
         "upvotes": [],
         "downvotes": []
+      },
+      {
+        "id": "v4b4n9nkv",
+        "parentId": "yztv96sug",
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "here, for reference the previous definition: _Short-term demand refers to forecasted or actual demand over a short planning horizon—typically days or weeks. It is used for near-term scheduling and order fulfilment decisions._",
+        "timestamp": "2026-12-22T08:11:59.767Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
