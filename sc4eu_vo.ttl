@@ -157,12 +157,11 @@
 <https://example.com#68392d7e-0253-4edc-96ef-d6f9c8306649> rdf:type rdfs:Resource;
     dcterms:identifier "68392d7e-0253-4edc-96ef-d6f9c8306649";
     rdfs:label "Capacity Bottleneck";
-    skos:altLabel "_DR pl";
-    dcterms:description "Not Available";
+    dcterms:description "A capacity bottleneck is a production resource, machine, or element that constrains product flow and whose throughput determines the maximum overall throughput of a production line.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Capacity_Bottleneck";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-04-23T09:36:18.089Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T07:56:27.479Z"^^xsd:dateTime.
 <https://example.com#5990ff8a-be1c-4485-a18d-1eb64db342e3> rdf:type rdfs:Resource;
     dcterms:identifier "5990ff8a-be1c-4485-a18d-1eb64db342e3";
     rdfs:label "Business Cycle";
