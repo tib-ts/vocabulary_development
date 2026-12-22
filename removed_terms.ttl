@@ -48,3 +48,12 @@
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
     dcterms:modified "2026-12-22T14:15:46.723Z"^^xsd:dateTime.
+<https://example.com#c66b03e7-249c-4bf8-962d-8a37200f2ae3> rdf:type rdfs:Resource;
+    dcterms:identifier "c66b03e7-249c-4bf8-962d-8a37200f2ae3";
+    rdfs:label "Confirmation";
+    skos:altLabel "_DR pl";
+    dcterms:description "Order acknowledgement";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Confirmation";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-12-22T14:16:36.676Z"^^xsd:dateTime.
