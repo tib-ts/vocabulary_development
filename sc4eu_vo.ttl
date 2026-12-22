@@ -323,11 +323,11 @@
 <https://example.com#b7277f2f-cef0-4188-81b8-be78f4869e56> rdf:type rdfs:Resource;
     dcterms:identifier "b7277f2f-cef0-4188-81b8-be78f4869e56";
     rdfs:label "Supply Demand Match";
-    dcterms:description "Supply-demand match is the alignment of available supply (materials and capacity) with customer demand in terms of quantity, timing, and product configuration.";
+    dcterms:description "Supply Demand Match is the alignment of available supply (materials and capacity) with customer demand in terms of quantity, timing, and product configuration.";
     rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-SCP%23Supply_Demand_Match";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2026-12-22T08:18:21.766Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T08:18:51.267Z"^^xsd:dateTime.
 <https://example.com#20aa6325-719a-4666-81f6-6d055ee97527> rdf:type rdfs:Resource;
     dcterms:identifier "20aa6325-719a-4666-81f6-6d055ee97527";
     rdfs:label "Supply Picture";
