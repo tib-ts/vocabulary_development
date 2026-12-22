@@ -1782,6 +1782,15 @@
         "author_uuid": "e1384413-730e-4264-a780-53d0c596a43a",
         "content": "This is a description of the use of VERTEX. But what is vertex?",
         "timestamp": "2026-06-11T08:58:16.065Z"
+      },
+      {
+        "id": "sdyu8uqv9",
+        "parentId": null,
+        "author_uuid": "23966540-5922-41c9-852f-d8314ea3c17d",
+        "content": "I have added a description that describes Vertex specificly",
+        "timestamp": "2026-12-22T14:31:14.868Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
