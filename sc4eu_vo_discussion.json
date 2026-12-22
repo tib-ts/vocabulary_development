@@ -1663,6 +1663,15 @@
         "author_uuid": "50e6c2b8-247e-412a-a3c8-749132bf960d",
         "content": "The supply picture is a representation of the total available and projected supply both inventory and production over a planning horizon.\nIt provides visibility for planners to assess whether and how current and planned supply can meet demand.",
         "timestamp": "2025-06-23T11:01:08.338Z"
+      },
+      {
+        "id": "6k0i0z0s7",
+        "parentId": null,
+        "author_uuid": "b0ff2c71-f336-48f9-aca2-6af6acb17ad9",
+        "content": "I revised the definition, according to Claudes input",
+        "timestamp": "2026-12-22T08:17:46.864Z",
+        "upvotes": [],
+        "downvotes": []
       }
     ]
   },
