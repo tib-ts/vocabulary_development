@@ -329,12 +329,10 @@
 <https://example.com#aa266f71-b4da-4673-8fa6-117fb0aa52f7> rdf:type rdfs:Resource;
     dcterms:identifier "aa266f71-b4da-4673-8fa6-117fb0aa52f7";
     rdfs:label "Target";
-    skos:altLabel "_DR pl";
-    dcterms:description "Targets are prescribed values for the different performance measures.";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-Planning%23Target";
+    dcterms:description "A target refers to a prescribed value for a defined objective or performance goal in the supply chain—such as desired inventory levels, service levels, or utilization rates—that guides decision-making in planning, allocation, and scheduling.";
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
-    dcterms:modified "2025-06-23T11:01:36.189Z"^^xsd:dateTime.
+    dcterms:modified "2026-12-22T14:27:28.486Z"^^xsd:dateTime.
 <https://example.com#214144da-cbaa-4950-ac65-70c46ded293f> rdf:type rdfs:Resource;
     dcterms:identifier "214144da-cbaa-4950-ac65-70c46ded293f";
     rdfs:label "Vertex";
