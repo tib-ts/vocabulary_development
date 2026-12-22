@@ -39,3 +39,12 @@
     ex:status "draft";
     dcterms:created "2024-08-01"^^xsd:date;
     dcterms:modified "2026-12-22T14:15:28.442Z"^^xsd:dateTime.
+<https://example.com#17aee842-7e96-456e-912e-8488117dc755> rdf:type rdfs:Resource;
+    dcterms:identifier "17aee842-7e96-456e-912e-8488117dc755";
+    rdfs:label "Customer Plant Data";
+    skos:altLabel "_DR sc";
+    dcterms:description "Not Available";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/dr/terms?iri=http%3A%2F%2Fwww.w3id.org%2Fecsel-dr-OM%23Customer_Plant_Data";
+    ex:status "draft";
+    dcterms:created "2024-08-01"^^xsd:date;
+    dcterms:modified "2026-12-22T14:15:46.723Z"^^xsd:dateTime.
